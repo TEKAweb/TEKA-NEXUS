@@ -374,9 +374,9 @@ Read our [Code of Conduct](CODE_OF_CONDUCT.md). Questions and support → [`SUPP
 <!-- TEKA:METRICS:START -->
 | 👀 Visitors (14d) | 📄 Views (14d) | 🧬 Cloners (14d) | 📥 Clones (14d) | ⭐ Stars | 🍴 Forks | 🐞 Open issues |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5 | 13 | 218 | 361 | 5 | 1 | 2 |
+| 7 | 15 | 196 | 313 | 6 | 1 | 2 |
 
-<sub>Real numbers from GitHub's own API · auto-refreshed daily · last update 2026-12-15 23:26 UTC · nothing sampled, nothing invented.</sub>
+<sub>Real numbers from GitHub's own API · auto-refreshed daily · last update 2026-12-16 14:35 UTC · nothing sampled, nothing invented.</sub>
 <!-- TEKA:METRICS:END -->
 
 <div align="center">
